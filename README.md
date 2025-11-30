@@ -25,7 +25,7 @@ Operating systems play a crucial role in managing computer resources efficiently
 
 1.  **Clone the Repository**
     ```bash
-    git clone [https://github.com/ChiranshAgarwal/CPU-Scheduler.git](https://github.com/ChiranshAgarwal/CPU-Scheduler.git)
+    git clone https://github.com/ChiranshAgarwal/CPU-Scheduler.git
     cd CPU-Scheduler
     ```
 
@@ -73,4 +73,5 @@ This ensures minimized Average Waiting Time and maximized CPU usage without manu
 ## References
 * **Algorithms:** [Neso Academy - OS Scheduling](https://youtube.com/playlist?list=PLBlnK6fEyqRitWSE_AyyySWfhRgyA-rHk&si=Kn5pgYnNhNxBF0DG)
 * **Framework:** [Electron Documentation](https://www.electronjs.org/docs/latest/)
+
 * **Logic Implementation:** [GeeksforGeeks](https://www.geeksforgeeks.org/cpu-scheduling-in-operating-systems/)
